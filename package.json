@@ -1,0 +1,57 @@
+{
+  "private": true,
+  "name": "theia-opencode",
+  "version": "0.1.0",
+  "license": "EPL-2.0 OR GPL-2.0-only WITH Classpath-exception-2.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "postinstall": "theia-patch",
+    "build": "npm run build:desktop",
+    "build:desktop": "npm run build -w theia-opencode-desktop",
+    "download:plugins": "theia download:plugins",
+    "start": "npm start -w theia-opencode-desktop"
+  },
+  "devDependencies": {
+    "@theia/cli": "1.78.1",
+    "@types/node": "^24.19.2",
+    "typescript": "~6.0.3"
+  },
+  "overrides": {
+    "@tootallnate/once": "^2.0.1",
+    "adm-zip": "^0.6.0",
+    "basic-ftp": "^6.2.2",
+    "dompurify": "^3.4.18",
+    "js-yaml": "^4.3.1",
+    "perfect-scrollbar": "1.5.5",
+    "serialize-javascript": "^7.1.0",
+    "tar": "^7.5.22",
+    "uuid": "^14.0.3"
+  },
+  "theiaPluginsDir": "plugins",
+  "theiaPlugins": {
+    "vscode-builtin-extensions": "https://github.com/eclipse-theia/vscode-builtin-extensions/releases/download/1.108.2/vscode-builtin-extensions-1.108.2.tar.gz"
+  },
+  "theiaPluginsExcludeIds": [
+    "ms-vscode.js-debug-companion",
+    "vscode.extension-editing"
+  ],
+  "allowScripts": {
+    "@parcel/watcher": true,
+    "cpu-features": true,
+    "drivelist": true,
+    "electron": true,
+    "esbuild": true,
+    "keytar": true,
+    "msgpackr-extract": true,
+    "native-keymap": true,
+    "node-pty": true,
+    "protobufjs": false,
+    "puppeteer": false,
+    "ssh2": true
+  }
+}
