@@ -1,0 +1,71 @@
+.opencode-tool {
+  border: 1px solid var(--theia-widget-border, var(--theia-sideBarSectionHeader-border));
+  border-radius: 4px;
+  margin: 4px 0;
+  padding: 4px 8px;
+}
+
+.opencode-tool > summary,
+.opencode-diff-header {
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  gap: 6px;
+}
+
+.opencode-diff-header {
+  cursor: default;
+  margin-top: 6px;
+}
+
+.opencode-title {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.opencode-output {
+  background: var(--theia-textCodeBlock-background);
+  font-family: var(--monaco-monospace-font);
+  margin: 6px 0 2px;
+  max-height: 320px;
+  overflow: auto;
+  padding: 6px;
+  white-space: pre-wrap;
+}
+
+.opencode-diff .added {
+  color: var(--theia-gitDecoration-addedResourceForeground);
+}
+
+.opencode-diff .removed {
+  color: var(--theia-gitDecoration-deletedResourceForeground);
+}
+
+.opencode-output .added {
+  background: var(--theia-diffEditor-insertedTextBackground);
+}
+
+.opencode-output .removed {
+  background: var(--theia-diffEditor-removedTextBackground);
+}
+
+.opencode-output .hunk {
+  color: var(--theia-descriptionForeground);
+}
+
+.opencode-status-completed {
+  color: var(--theia-testing-iconPassed);
+}
+
+.opencode-status-failed {
+  color: var(--theia-errorForeground);
+}
+
+.opencode-welcome {
+  padding: 24px 16px;
+}
+
+.opencode-welcome .theia-button {
+  margin: 8px 0 0;
+}

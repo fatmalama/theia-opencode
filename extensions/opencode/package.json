@@ -10,6 +10,7 @@
   ],
   "theiaExtensions": [
     {
+      "frontend": "lib/browser/opencode-frontend-module",
       "backend": "lib/node/opencode-backend-module"
     }
   ],
